@@ -1,0 +1,32 @@
+{
+  "name": "ระบบคำนวณโหลดไฟฟ้าในบ้าน",
+  "short_name": "โหลดไฟฟ้า",
+  "description": "คำนวณกำลังไฟ (P), กระแส (I), ความต้านทาน (R), พลังงาน และค่าไฟต่อเดือน",
+  "lang": "th",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
